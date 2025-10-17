@@ -1,0 +1,55 @@
+<!doctype html>
+<html lang="hu">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>F1 bemutató — Főoldal</title>
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+  <header>
+    <h1>Forma‑1 (F1) — Bemutató</h1>
+    <nav>
+      <a href="index.html">Főoldal</a>
+      <a href="teams.html">Csapatok & Állások</a>
+      <a href="lando.html">Lando Norris bemutatása</a>
+    </nav>
+  </header>
+
+  <main>
+    <section>
+      <h2>Miről szól az F1?</h2>
+      <p>Az F1 a világ csúcskategóriás együléses autóverseny-sorozata. A versenyhétvégék tipikusan szabadedzésből, időmérőből és versenyből állnak.</p>
+    </section>
+
+    <section>
+      <h2>Alapvető szabályok (röviden)</h2>
+      <ul>
+        <li>Pontozás: az első 10 helyezett kap pontot (1. hely: 25 | 2.hely: 18 | 3.hely: 15 | 4. hely: 12 | 5.hely: 10 | 6.hely: 8 és innentől 10-ig lefele 2 ponttal csökken).</li>
+        <li>Minden futam konstruktőri és egyéni pontokat ad.</li>
+        <li>Csütörtök-péntek-szombat-vasárnap felépítés: edzés/edzés/időmérő/verseny.</li>
+      </ul>
+    </section>
+
+    <section>
+      <h2>Jelenlegi pályák (példa lista)</h2>
+      <p>példalista pályák, nem a rendes kalendár.</p>
+      <ul id="tracksList"></ul>
+    </section>
+
+    <section>
+      <h2>Interaktív feladat</h2>
+      <p>Próbáld ki az oldal jobb alsó sávjában található vezérlőket: számold össze a pályákat vagy keresd a kívánt pályát.</p>
+      <div class="controls">
+        <input id="trackSearch" placeholder="Keresés pályanév alapján">
+        <button id="btnSearch">Keresés</button>
+        <button id="btnCount">Pályák száma</button>
+        <div id="searchResult" class="result"></div>
+      </div>
+    </section>
+  </main>
+
+
+<script src="js/app.js"></script>
+</body>
+</html>

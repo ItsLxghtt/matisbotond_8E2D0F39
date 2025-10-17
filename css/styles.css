@@ -1,0 +1,13 @@
+*{box-sizing:border-box;font-family:Arial,Helvetica,sans-serif}
+body{margin:0;line-height:1.5;background:#f5f7fb;color:#111}
+header{background:#0b2340;color:#fff;padding:1rem}
+nav a{color:#fff;margin-right:1rem;text-decoration:none}
+main{padding:1rem}
+h1,h2{margin-top:0}
+.controls{margin-top:0.5rem}
+.controls input{padding:0.4rem}
+.controls button{padding:0.4rem;margin-left:0.4rem}
+.result{margin-top:0.5rem;padding:0.5rem;background:#eef}
+#teamsContainer{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:1rem;margin-top:1rem}
+.team{padding:0.8rem;border:1px solid #ccc;border-radius:6px;background:#fff}
+footer{padding:1rem;text-align:center;font-size:0.9rem;border-top:1px solid #ddd;margin-top:2rem}
